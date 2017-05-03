@@ -1,0 +1,2 @@
+Tux Paint includes a number of 'filters' and 'special effects' which can be applied to a drawing, such as blurring, fading, and making the picture look as though it was drawn in chalk on pavement. These are available through the 'Magic' tool in Tux Paint. Starting with version 0.9.18, Tux Paint's 'Magic' tools are built as plugins that are loaded at runtime and use a C API specifically for creating such tools.[4]
+
